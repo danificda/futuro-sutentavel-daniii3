@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sustentável - Trabalho Escolar</title>
+
+    <style>
+        /* Reset básico para o site não ter espaços sobrando */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Menu fixo no topo */
+        header {
+            background-color: #0056b3; /* Azul */
+            color: white;
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 0 15px;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00; /* Amarelo no destaque */
+        }
+
+        /* Estilização das seções (Slides) */
+        .slide {
+            padding: 120px 20px 60px; /* Espaço para não ficar embaixo do menu */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 2px solid #ddd;
+        }
+
+        h1 { color: #0056b3; font-size: 3rem; margin-bottom: 20px; }
+        h2 { color: #d32f2f; margin-bottom: 15px; } /* Vermelho nos títulos */
+
+        ul {
+            text-align: left;
+            display: inline-block;
+            margin-top: 20px;
+            font-size: 1.2rem;
+        }
+
+        li { margin-bottom: 10px; }
+
+        /* Botão Interativo */
+        #btnInterativo {
+            background-color: #ffcc00; /* Amarelo */
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            margin-top: 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        #btnInterativo:hover {
+            transform: scale(1.05);
+            background-color: #d32f2f; /* Vermelho no hover */
+            color: white;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsividade para Celular */
+        @media (max-width: 768px) {
+            nav { flex-direction: column; }
+            nav ul { margin-top: 15px; }
+            h1 { font-size: 2rem; }
+            .slide { padding-top: 160px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><strong>SustentaEdu</strong></div>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Equilíbrio</a></li>
+                <li><a href="#meioambiente">Impacto</a></li>
+                <li><a href="#conclusao">Fim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="slide">
+            <h1>Futuro Sustentável</h1>
+            <p>O equilíbrio entre a produção e o meio ambiente é o segredo para a nossa sobrevivência.</p>
+            <button id="btnInterativo">Receber uma Missão Verde</button>
+        </section>
+
+        <section id="sobre" class="slide" style="background-color: #e3f2fd;">
+            <h2>O Desafio do Equilíbrio</h2>
+            <p>Precisamos atender às necessidades de hoje sem comprometer as gerações futuras.</p>
+            <ul>
+                <li><strong>Produzir mais</strong> com menos recursos.</li>
+                <li><strong>Reutilizar</strong> materiais em ciclos infinitos.</li>
+                <li><strong>Preservar</strong> a biodiversidade local.</li>
+            </ul>
+        </section>
+
+        
+
+        <section id="meioambiente" class="slide">
+            <h2>Meio Ambiente em Pauta</h2>
+            <p>A natureza não é um recurso infinito. Veja as prioridades:</p>
+            <div style="background: #fff; padding: 20px; border-radius: 10px; border-left: 5px solid #d32f2f;">
+                <p>1. Descarbonização da economia.</p>
+                <p>2. Proteção das fontes de água potável.</p>
+                <p>3. Restauração de florestas nativas.</p>
+            </div>
+        </section>
+
+        <section id="conclusao" class="slide" style="background-color: #fff9c4;">
+            <h2>Conclusão</h2>
+            <p>Como alunos do 3º ano, somos a liderança do amanhã.</p>
+            <p><strong>Produção Sustentável = Futuro Garantido.</strong></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Trabalho de Escola - 3º Ano Ensino Médio &copy; 2026</p>
+    </footer>
+
+    <script>
+        // Selecionamos o botão pelo ID
+        const botao = document.getElementById("btnInterativo");
+
+        // Criamos uma lista de mensagens (missões)
+        const missoes = [
+            "Missão: Tente passar um dia sem usar copos descartáveis!",
+            "Missão: Desligue o monitor sempre que levantar da cadeira.",
+            "Missão: Ensine alguém sobre a regra dos 3R (Reduzir, Reutilizar, Reciclar).",
+            "Missão: Verifique se as torneiras da sua casa estão bem fechadas."
+        ];
+
+        // Adicionamos o evento de clique
+        botao.addEventListener("click", function() {
+            // Sorteia uma missão
+            const sorteio = Math.floor(Math.random() * missoes.length);
+            const missaoEscolhida = missoes[sorteio];
+
+            // Mostra o alerta na tela
+            alert(missaoEscolhida);
+
+            // Um efeito extra: muda a cor do título para Azul quando clica
+            document.querySelector("h1").style.color = "#d32f2f";
+            botao.innerText = "Missão Recebida!";
+        });
+    </script>
+</body>
+</html>
